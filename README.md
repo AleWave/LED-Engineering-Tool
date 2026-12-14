@@ -1,8 +1,4 @@
-# LET V0.5
-Caricare tutti i file e la cartella data su GitHub Pages (main/root).
-Database Rev. 04: 180 modelli. Nuove fonti ufficiali Chipone e Macroblock, catalogo individuale distinto dal datasheet.
-Ricerca comparazione alfabetica, report A4 orizzontale con categorie, requisiti e fonti, salvataggio locale di un progetto, vista per tecnologia, riscontri obbligatori/preferenziali separati.
-I dati non documentati non costituiscono incompatibilità. Prezzi, firmware, prestazioni simultanee e qualità del modulo richiedono conferma. Nessuna certificazione. Quality Check non implementato.
+# LET V0.7
+Caricare tutti i file e le cartelle su GitHub Pages (main / root). Non caricare lo ZIP direttamente. Conservare un backup prima di aggiornare.
 
-## V0.6 – Quality Check
-Checklist, griglia fotometrica 3×3, matrice camera, punteggi manuali ponderati, gate indipendenti, non conformità, salvataggio locale e JSON, report A4 orizzontale. I pesi e le soglie illustrative derivano dalla guida LET al collaudo Rev. 01. Nessuna certificazione automatica; dati e criteri devono essere concordati. Il database e il selettore V0.5 restano invariati. Il salvataggio selector mantiene la chiave precedente per compatibilità.
+V0.7: archivio multiprogetto, copie di collaudo, confronto 2–4 collaudi, backup JSON, bozze automatiche, trasferimento requisiti Selector → Quality Check, pattern PNG RGB 8 bit, manuali PDF. Database Rev.04 invariato (180 IC). Le funzioni e i salvataggi singoli V0.6 restano disponibili; per archiviare un vecchio salvataggio, recuperarlo e scegliere Salva in archivio. Il nuovo archivio è locale al browser, non sincronizzato. Le copie di collaudo conservano lo storico; il salvataggio normale aggiorna il record aperto nella sessione. Il backup include archivio e bozze, non i precedenti slot singoli. Il confronto non certifica l'accettazione. I pattern non certificano la profondità di bit o il refresh.
