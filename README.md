@@ -1,11 +1,3 @@
-# LET – LED Engineering Tool V0.2
-
-Caricare tutti i file e la cartella data nella root del repository GitHub Pages.
-
-- Catalogo Rev. 01: 165 modelli invariati.
-- Graduatoria documentale: riscontri, preferenza PWM, profilo censito e dati mancanti.
-- Schede IC apribili dal catalogo e dai risultati.
-- Nessuna certificazione di compatibilità; i valori non dimostrano prestazioni simultanee.
-- Quality Check predisposto, non implementato.
-
-Per avvio locale: `python -m http.server 8000` e aprire http://localhost:8000.
+# LET V0.3
+Caricare tutti i file e la cartella data su GitHub Pages.
+Database: 167 modelli (verificare conteggio nel sito), arricchimento parziale con fonti primarie. Nessuna certificazione di compatibilità. Refresh dichiarato non trattato come limite massimo se inferiore al target. Grayscale IC non equivale al grayscale effettivo del sistema. Receiving card raccolta come dato di progetto, non verifica automatica firmware. Quality Check non implementato.

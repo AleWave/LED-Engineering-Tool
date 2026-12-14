@@ -1003,13 +1003,18 @@
   {
     "model": "ICND1065S",
     "profile": "ICND1065S",
-    "technology": "PWM",
-    "channels": "16",
-    "scan": "64",
-    "refresh": "3840",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "scan": 64,
+    "refresh": 3840,
     "current": "0,5–25",
     "source": "1/4",
-    "family": "PWM"
+    "family": "PWM",
+    "scanMin": 1,
+    "accuracy": "<±2%",
+    "gclk": "PLL",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/555"
   },
   {
     "model": "ICND2059AP",
@@ -1025,24 +1030,34 @@
   {
     "model": "ICND2152",
     "profile": "ICND2152",
-    "technology": "PWM",
-    "channels": "16",
-    "scan": "16",
-    "refresh": "3840",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "scan": 16,
+    "refresh": 7680,
     "current": "1–30",
     "source": "1/4",
-    "family": "PWM"
+    "family": "PWM",
+    "scanMin": 1,
+    "accuracy": "<±2%",
+    "gclk": "Esterno",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/537"
   },
   {
     "model": "ICND2153",
     "profile": "ICND2153",
     "technology": "PWM / CA",
-    "channels": "16",
-    "scan": "32",
-    "refresh": "3840",
+    "channels": 16,
+    "scan": 32,
+    "refresh": 3840,
     "current": "0,5–25",
     "source": "1/2",
-    "family": "PWM"
+    "family": "PWM",
+    "scanMin": 1,
+    "accuracy": "<±2%",
+    "gclk": "Esterno",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/601"
   },
   {
     "model": "ICND2159",
@@ -1157,24 +1172,31 @@
   {
     "model": "MBI5253",
     "profile": null,
-    "technology": "SRAM S-PWM",
-    "channels": "16",
-    "scan": "32",
+    "technology": "S-PWM / CA",
+    "channels": 16,
+    "scan": 32,
     "refresh": null,
     "current": "0,5–20",
     "source": "5 / 3/4",
-    "family": "PWM"
+    "family": "PWM",
+    "gray": 14,
+    "accuracy": "<±1,5% tipico",
+    "gclk": "Moltiplicatore",
+    "ghost": true,
+    "features": "Circuito anti-ghosting; rilevazione LED aperto",
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/45"
   },
   {
     "model": "MBI5254",
     "profile": "MBI5254",
-    "technology": null,
-    "channels": null,
-    "scan": null,
+    "technology": "S-PWM / CA",
+    "channels": 16,
+    "scan": 64,
     "refresh": null,
     "current": null,
     "source": "1/—",
-    "family": "PWM"
+    "family": "PWM",
+    "primary": "https://www.mblock.com.tw/en/news/detail/251"
   },
   {
     "model": "MBI5268",
@@ -1190,13 +1212,19 @@
   {
     "model": "MBI5353",
     "profile": "MBI5353",
-    "technology": "SRAM S-PWM",
-    "channels": "48",
-    "scan": "32",
+    "technology": "S-PWM / CA",
+    "channels": 48,
+    "scan": 32,
     "refresh": null,
     "current": "0,5–20",
     "source": "1/3",
-    "family": "PWM"
+    "family": "PWM",
+    "gray": 16,
+    "accuracy": "<±1,5% tipico",
+    "gclk": "Moltiplicatore",
+    "ghost": true,
+    "features": "Circuito anti-ghosting; rilevazione LED aperto; risparmio dinamico su nero",
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/46"
   },
   {
     "model": "MY9221",
@@ -1531,13 +1559,18 @@
   {
     "model": "ICND1065L",
     "profile": null,
-    "technology": "PWM",
-    "channels": "16",
-    "scan": "64",
-    "refresh": "3840",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "scan": 64,
+    "refresh": 3840,
     "current": "0,5–30",
     "source": "—/4",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "scanMin": 1,
+    "accuracy": "<±2%",
+    "gclk": "PLL",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/598"
   },
   {
     "model": "ICND2038S",
@@ -1575,35 +1608,50 @@
   {
     "model": "ICND2153S",
     "profile": null,
-    "technology": "PWM",
-    "channels": "16",
-    "scan": "32",
-    "refresh": "7680",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "scan": 32,
+    "refresh": 7680,
     "current": "0,5–30",
     "source": "—/4",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "scanMin": 1,
+    "accuracy": "<±1,5%",
+    "gclk": "PLL",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/602"
   },
   {
     "model": "ICND2165",
     "profile": null,
-    "technology": "PWM",
-    "channels": "16",
-    "scan": "64",
-    "refresh": "3840",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "scan": 64,
+    "refresh": 3840,
     "current": "0,5–25",
     "source": "—/4",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "scanMin": 1,
+    "accuracy": "<±1,5%",
+    "gclk": "PLL",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/159"
   },
   {
     "model": "ICND2169",
     "profile": null,
-    "technology": "PWM",
-    "channels": "16",
-    "scan": "64",
-    "refresh": "3840",
+    "technology": "PWM / CC",
+    "channels": 16,
+    "scan": 64,
+    "refresh": 3840,
     "current": "0,5–18",
     "source": "—/4",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "scanMin": 1,
+    "accuracy": "<±2%",
+    "gclk": "PLL",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/162"
   },
   {
     "model": "ICND2200",
@@ -1641,13 +1689,18 @@
   {
     "model": "ICND3065",
     "profile": null,
-    "technology": "PWM",
-    "channels": "16",
-    "scan": "64",
-    "refresh": "7680",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "scan": 64,
+    "refresh": 7680,
     "current": "0,5–25",
     "source": "—/4",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "scanMin": 1,
+    "accuracy": "<±1,25%",
+    "gclk": "PLL",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/183"
   },
   {
     "model": "ICND3069",
@@ -1764,11 +1817,15 @@
     "profile": null,
     "technology": "SRAM S-PWM",
     "channels": "16",
-    "scan": null,
+    "scan": 64,
     "refresh": null,
     "current": "0,5–20",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "gray": 16,
+    "ghost": true,
+    "features": "Soluzione Hawkeye 150 con MBI5989: 16 bit a circa 4 kHz; corrente a VDD 4,2 V. Scan esatto della prova da confermare.",
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/combination/detail/14"
   },
   {
     "model": "MBI5292",
@@ -1784,13 +1841,14 @@
   {
     "model": "MBI5754",
     "profile": null,
-    "technology": "SRAM S-PWM",
-    "channels": "16",
-    "scan": null,
+    "technology": "PWM / CC",
+    "channels": 16,
+    "scan": 64,
     "refresh": null,
     "current": "1–18",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "primary": "https://www.mblock.com.tw/en/news/detail/251"
   },
   {
     "model": "MBI5756",
@@ -1813,5 +1871,33 @@
     "current": "0,5–20",
     "source": "—/3",
     "family": "EXTRA"
+  },
+  {
+    "model": "ICND2150S",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/—",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "scan": 16,
+    "scanMin": 1,
+    "refresh": 3840,
+    "current": "0,5–30",
+    "accuracy": "<±2%",
+    "gclk": "Esterno",
+    "refreshNote": "Valore dichiarato dal produttore; non necessariamente massimo né simultaneo con altri requisiti.",
+    "primary": "https://www.chiponeic.com/en/pwmsg/538"
+  },
+  {
+    "model": "MBI5359",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/—",
+    "technology": "PWM",
+    "scan": 32,
+    "gray": 16,
+    "refresh": 3840,
+    "simultaneous": "Dimostrazione produttore: 1/32, 16 bit e 3840 Hz simultanei; non certifica il modulo finale.",
+    "primary": "https://www.mblock.com.tw/en/news/detail/249"
   }
 ]
