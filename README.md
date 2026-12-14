@@ -1,4 +1,11 @@
-# LET V0.7
-Caricare tutti i file e le cartelle su GitHub Pages (main / root). Non caricare lo ZIP direttamente. Conservare un backup prima di aggiornare.
+# LET V1.0
+Pubblicare tutti i file e cartelle su GitHub Pages (main / root), inclusi help.js, data e docs. Prima dell'aggiornamento esportare un backup dalla V0.7. Le chiavi localStorage sono mantenute per la compatibilità. Nessun server, account o sincronizzazione.
 
-V0.7: archivio multiprogetto, copie di collaudo, confronto 2–4 collaudi, backup JSON, bozze automatiche, trasferimento requisiti Selector → Quality Check, pattern PNG RGB 8 bit, manuali PDF. Database Rev.04 invariato (180 IC). Le funzioni e i salvataggi singoli V0.6 restano disponibili; per archiviare un vecchio salvataggio, recuperarlo e scegliere Salva in archivio. Il nuovo archivio è locale al browser, non sincronizzato. Le copie di collaudo conservano lo storico; il salvataggio normale aggiorna il record aperto nella sessione. Il backup include archivio e bozze, non i precedenti slot singoli. Il confronto non certifica l'accettazione. I pattern non certificano la profondità di bit o il refresh.
+## Novità
+- Aiuto contestuale (?) per tutti i campi principali del Selector, requisiti e priorità: spiegazione tecnica, semplice e indicazioni di scelta.
+- Esportazione JSON del singolo progetto Selector e dei record dell'archivio; importazione dei record dall'archivio con gestione duplicati; nomi datati e promemoria backup.
+- Stato non conformità Da ricollaudare; non equivale a chiusura. Avviso sulle combinazioni prestazionali non documentate.
+- Database Rev.04 invariato (180 modelli). I dati mancanti, i prezzi e la compatibilità firmware restano da verificare. Report e scoring sono strumenti operativi, non certificazioni.
+
+## Uso
+Selector: compila requisiti, usa ? se necessario, analizza, confronta IC e stampa report. Quality Check: compila anagrafica, prove, misure e gate; gestisci non conformità, salva o esporta. Archivio: conserva, esporta e importa progetti e backup. Test Patterns: genera PNG RGB 8 bit alla risoluzione nativa. Manuali: guide tecniche originali. I dati sono locali al browser; conservare backup JSON esterni.
