@@ -391,13 +391,18 @@
   {
     "model": "MBI5030",
     "profile": "MBI5030",
-    "technology": null,
-    "channels": null,
-    "scan": null,
+    "technology": "S-PWM / CA",
+    "channels": 16,
+    "scan": 1,
     "refresh": null,
-    "current": null,
+    "current": "8–90",
     "source": "1/—",
-    "family": "COMMON"
+    "family": "COMMON",
+    "accuracy": "<±1,5% tipico",
+    "gray": 16,
+    "scanMin": 1,
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/33",
+    "features": "PWM 12/16 bit; scan statico; guadagno 8 bit"
   },
   {
     "model": "MBI5034",
@@ -424,7 +429,9 @@
     "dclk": 25,
     "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/18",
     "ghost": true,
-    "features": "Precarica anti-ghosting"
+    "features": "Precarica anti-ghosting",
+    "applicationEvidence": "Outdoor / rental: indicato nel catalogo applicativo Macroblock",
+    "applicationSource": "https://www.mblock.com.tw/en/application/1"
   },
   {
     "model": "MBI5125",
@@ -1784,24 +1791,33 @@
   {
     "model": "MBI5026",
     "profile": null,
-    "technology": "Classic",
-    "channels": "16",
+    "technology": "General / CA",
+    "channels": 16,
     "scan": null,
     "refresh": null,
     "current": "5–90",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "<±3% tipico",
+    "dclk": 25,
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/12",
+    "features": "Uscite sink; tensione uscita max 17 V"
   },
   {
     "model": "MBI5035",
     "profile": null,
-    "technology": "Classic",
-    "channels": "16",
+    "technology": "General / CA",
+    "channels": 16,
     "scan": null,
     "refresh": null,
-    "current": "3–45",
+    "current": "3–40",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "<±3% tipico",
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/17",
+    "features": "Low knee voltage: 0,2 V a 20 mA; scheda riporta 45 mA nella tabella e 40 mA nel testo: adottato 40 mA, limite da confermare",
+    "lowKnee": true,
+    "currentUncertain": true
   },
   {
     "model": "MBI5167",
@@ -1818,12 +1834,14 @@
     "model": "MBI5251",
     "profile": null,
     "technology": "SRAM S-PWM",
-    "channels": "16",
+    "channels": 16,
     "scan": null,
     "refresh": null,
     "current": "2–45",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
   },
   {
     "model": "MBI5252",
@@ -1855,12 +1873,14 @@
     "model": "MBI5292",
     "profile": null,
     "technology": "SRAM S-PWM",
-    "channels": "16",
+    "channels": 16,
     "scan": null,
     "refresh": null,
-    "current": "0,85–20",
+    "current": "0,4–20",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "<±1% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
   },
   {
     "model": "MBI5754",
@@ -1878,23 +1898,29 @@
     "model": "MBI5756",
     "profile": null,
     "technology": "SRAM S-PWM",
-    "channels": "16",
+    "channels": 16,
     "scan": null,
     "refresh": null,
     "current": "1–18",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1",
+    "applicationEvidence": "Outdoor / rental: indicato nel catalogo applicativo Macroblock",
+    "applicationSource": "https://www.mblock.com.tw/en/application/1"
   },
   {
     "model": "MBI5850",
     "profile": null,
     "technology": "SRAM S-PWM",
-    "channels": "12",
+    "channels": 12,
     "scan": null,
     "refresh": null,
     "current": "0,5–20",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
   },
   {
     "model": "ICND2150S",
@@ -1937,5 +1963,135 @@
     "accuracy": "±2%",
     "primary": "https://www.chiponeic.com/en/GLD/595",
     "refreshNote": "Valore di catalogo, non massimo garantito; condizioni simultanee non documentate."
+  },
+  {
+    "model": "ICND2055",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/—",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "current": "0,5–25",
+    "scan": 32,
+    "scanMin": 1,
+    "refresh": 3840,
+    "accuracy": "<±2%",
+    "features": "SRAM 16 KB",
+    "primary": "https://www.chiponeic.com/en/pwmsg/180"
+  },
+  {
+    "model": "ICND2065",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/—",
+    "technology": "PWM / CA",
+    "channels": 16,
+    "current": "0,5–25",
+    "scan": 64,
+    "scanMin": 1,
+    "refresh": 3840,
+    "accuracy": "<±2%",
+    "features": "SRAM 32 KB",
+    "primary": "https://www.chiponeic.com/en/pwmsg/179"
+  },
+  {
+    "model": "MBI5763",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 48,
+    "current": "0,3–10",
+    "accuracy": "<±2% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5762",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 48,
+    "current": "0,5–10",
+    "accuracy": "<±2% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5262",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "4–100",
+    "accuracy": "<±2,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5043",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "1–45",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5040",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "2–60",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5031",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "8–90",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5056",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "2–45",
+    "accuracy": "<±2,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5039",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "3–90",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5038",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "3–45",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+  },
+  {
+    "model": "MBI5037",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/3",
+    "channels": 16,
+    "current": "3–80",
+    "accuracy": "<±1,5% tipico",
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
   }
 ]
