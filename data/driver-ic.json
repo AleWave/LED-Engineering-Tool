@@ -2042,7 +2042,12 @@
     "channels": 16,
     "current": "2–60",
     "accuracy": "<±1,5% tipico",
-    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1"
+    "catalogPrimary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/1",
+    "technology": "S-PWM",
+    "scan": 1,
+    "gray": 16,
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/35",
+    "features": "Statico; grayscale 16/12 bit; dot correction 8 bit; rilevazione LED aperto/cortocircuito e protezione termica."
   },
   {
     "model": "MBI5031",
