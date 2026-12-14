@@ -333,12 +333,16 @@
     "model": "ICND2046",
     "profile": "ICND2046",
     "technology": "General",
-    "channels": "16",
-    "scan": "32",
-    "refresh": "1920",
+    "channels": 16,
+    "scan": 32,
+    "refresh": 1920,
     "current": "0,5–45",
     "source": "1/2",
-    "family": "COMMON"
+    "family": "COMMON",
+    "accuracy": "±2%",
+    "primary": "https://www.chiponeic.com/en/GLD/592",
+    "refreshNote": "Valore di catalogo, non massimo garantito; condizioni simultanee non documentate.",
+    "scanMin": 1
   },
   {
     "model": "LYD6126-C",
@@ -409,13 +413,18 @@
   {
     "model": "MBI5124",
     "profile": "MBI5124",
-    "technology": "Classic",
-    "channels": "16",
+    "technology": "General / CA",
+    "channels": 16,
     "scan": null,
     "refresh": null,
     "current": "1–25",
     "source": "1/3",
-    "family": "COMMON"
+    "family": "COMMON",
+    "accuracy": "±1,5% tipico",
+    "dclk": 25,
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/18",
+    "ghost": true,
+    "features": "Precarica anti-ghosting"
   },
   {
     "model": "MBI5125",
@@ -1576,34 +1585,46 @@
     "model": "ICND2038S",
     "profile": null,
     "technology": "General",
-    "channels": "16",
-    "scan": "32",
-    "refresh": "1920",
+    "channels": 16,
+    "scan": 32,
+    "refresh": 1920,
     "current": "0,5–45",
     "source": "—/2",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "±2%",
+    "primary": "https://www.chiponeic.com/en/GLD/591",
+    "refreshNote": "Valore di catalogo, non massimo garantito; condizioni simultanee non documentate.",
+    "scanMin": 1
   },
   {
     "model": "ICND2047",
     "profile": null,
     "technology": "General",
-    "channels": "16",
-    "scan": "64",
-    "refresh": "3840",
+    "channels": 16,
+    "scan": 64,
+    "refresh": 3840,
     "current": "0,5–45",
     "source": "—/2",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "±2%",
+    "primary": "https://www.chiponeic.com/en/GLD/593",
+    "refreshNote": "Valore di catalogo, non massimo garantito; condizioni simultanee non documentate.",
+    "scanMin": 1
   },
   {
     "model": "ICND2049",
     "profile": null,
     "technology": "General / CC",
-    "channels": "16",
-    "scan": "32",
-    "refresh": "1920",
+    "channels": 16,
+    "scan": 32,
+    "refresh": 1920,
     "current": "0,5–25",
     "source": "—/2",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "±2%",
+    "primary": "https://www.chiponeic.com/en/GLD/594",
+    "refreshNote": "Valore di catalogo, non massimo garantito; condizioni simultanee non documentate.",
+    "scanMin": 1
   },
   {
     "model": "ICND2153S",
@@ -1749,13 +1770,16 @@
   {
     "model": "MBI5025",
     "profile": null,
-    "technology": "Classic",
-    "channels": "16",
+    "technology": "General / CA",
+    "channels": 16,
     "scan": null,
     "refresh": null,
     "current": "1–45",
     "source": "—/3",
-    "family": "EXTRA"
+    "family": "EXTRA",
+    "accuracy": "±1,5% tipico",
+    "dclk": 25,
+    "primary": "https://www.mblock.com.tw/en/Driver_ICs/LED_Driver_ICs/detail/11"
   },
   {
     "model": "MBI5026",
@@ -1899,5 +1923,19 @@
     "refresh": 3840,
     "simultaneous": "Dimostrazione produttore: 1/32, 16 bit e 3840 Hz simultanei; non certifica il modulo finale.",
     "primary": "https://www.mblock.com.tw/en/news/detail/249"
+  },
+  {
+    "model": "ICND2126",
+    "family": "EXTRA",
+    "profile": null,
+    "source": "—/—",
+    "technology": "General",
+    "channels": 16,
+    "scan": null,
+    "refresh": 1920,
+    "current": "8–100",
+    "accuracy": "±2%",
+    "primary": "https://www.chiponeic.com/en/GLD/595",
+    "refreshNote": "Valore di catalogo, non massimo garantito; condizioni simultanee non documentate."
   }
 ]
