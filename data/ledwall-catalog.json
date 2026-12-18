@@ -1,0 +1,120 @@
+{
+  "schema": "let-design-catalog-1",
+  "power": {
+    "watts": null,
+    "margin": null
+  },
+  "products": [
+    {
+      "id": "demo-195",
+      "name": "ESEMPIO – Indoor P1.95",
+      "pitch": 1.953125,
+      "w": 500,
+      "h": 500,
+      "px": 256,
+      "py": 256,
+      "kg": 8,
+      "wm2": 600,
+      "brands": [
+        "Colorlight",
+        "NovaStar",
+        "AOTO",
+        "Sinapsi"
+      ],
+      "powerIn": "DEMO-PWR-IN-",
+      "powerLink": "DEMO-PWR-LINK-050",
+      "dataIn": "DEMO-DATA-IN-",
+      "dataLink": "DEMO-DATA-LINK-050",
+      "demo": true
+    }
+  ],
+  "controllers": [
+    {
+      "id": "sinapsi-8",
+      "brand": "Sinapsi",
+      "name": "Sinapsi 8",
+      "ports": 8,
+      "total": null,
+      "width": null,
+      "height": null,
+      "portWidth": null,
+      "portHeight": null,
+      "portPixels": null,
+      "modes": [
+        "60"
+      ],
+      "same": true,
+      "separate": false,
+      "source": "Numero porte e modalità backup forniti dall’utente; altri limiti da integrare.",
+      "demo": false
+    },
+    {
+      "id": "sinapsi-16",
+      "brand": "Sinapsi",
+      "name": "Sinapsi 16",
+      "ports": 16,
+      "total": null,
+      "width": null,
+      "height": null,
+      "portWidth": null,
+      "portHeight": null,
+      "portPixels": null,
+      "modes": [
+        "60"
+      ],
+      "same": true,
+      "separate": false,
+      "source": "Numero porte e modalità backup forniti dall’utente; altri limiti da integrare.",
+      "demo": false
+    },
+    {
+      "id": "sinapsi-24",
+      "brand": "Sinapsi",
+      "name": "Sinapsi 24",
+      "ports": 24,
+      "total": null,
+      "width": null,
+      "height": null,
+      "portWidth": null,
+      "portHeight": null,
+      "portPixels": null,
+      "modes": [
+        "60"
+      ],
+      "same": true,
+      "separate": false,
+      "source": "Numero porte e modalità backup forniti dall’utente; altri limiti da integrare.",
+      "demo": false
+    }
+  ],
+  "rules": [
+    {
+      "brand": "Colorlight",
+      "mode": "60",
+      "pixels": 650000,
+      "width": null,
+      "height": null
+    },
+    {
+      "brand": "NovaStar",
+      "mode": "60",
+      "pixels": 650000,
+      "width": null,
+      "height": null
+    },
+    {
+      "brand": "AOTO",
+      "mode": "60",
+      "pixels": 650000,
+      "width": null,
+      "height": null
+    },
+    {
+      "brand": "Sinapsi",
+      "mode": "60",
+      "pixels": 650000,
+      "width": null,
+      "height": null
+    }
+  ]
+}
